@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+}
+body { 
+    background:rgb(193, 198, 240);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: rgb(201, 172, 235);
+    height: 60px;
+    margin-right: 0px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.BEE {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    font-size: 2em;
+
+}
+
+.nav {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    padding: 10px;
+    top: 0px;
+    left: 100px; 
+    margin-left: 295px;
+    align-items: center;
+    
+}
+
+.nav a {
+
+    position: relative;
+    font-size: 1.1em;
+    color: rgb(8, 2, 2);
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.nav a::after {
+
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background-color: rgb(15, 11, 11);
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform 0.5s ease;
+    
+}
+
+.nav a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.nav .btnlogin-popup {
+
+    width: 100px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid rgb(17, 9, 9);
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(17, 11, 11);
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .5s;
+
+}
+
+.nav .btnlogin-popup:hover {
+
+    background-color: rgb(123, 187, 247);
+    color: rgb(0, 0, 0);
+
+}
+
+.text {
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(12, 11, 11);
+    font-size: 1em;
+}
+
+.box, .box1, .box2, .box3 {
+    height: 380px;           
+    width: 300px;
+    border-radius: 10px;
+    padding: 10px;
+    background: rgba(85, 1, 255, 0.1);
+    backdrop-filter: blur(20px);
+    
+}
+
+.upper-box1, .upper-box2, .upper-box, .upper-box3 {
+    height: 180px;           
+    border: 2px solid black;
+    width:275px;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.upper-box {
+    background: url("download.jpg") no-repeat;
+   background-size: cover;
+}
+.wrapper, .wrapper1, .wrapper2, .wrapper3 {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    width: 450px;
+    height: auto;
+    padding: 40px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0, 0, 30px rgba(247, 246, 246, 0.993);
+    background: transparent;
+    display: 0;
+}
+
+
+
+.upper-box1 {
+    background: url("images (1).png") no-repeat, fixed;
+    background-size: cover;
+}
+
+.card, .card1 {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    backdrop-filter: blur(20px);
+    background: transparent;
+}
+
+.upper-box2 {
+    background: url("bumble.png") no-repeat, fixed;
+    background-size: cover;
+    object-position: center;
+    
+}
+
+.upper-box3 {
+    background: url("common.png") no-repeat, fixed;
+    background-size: cover;
+    object-position: center;
+    
+}
+
+.card1 {
+    flex-direction: row;
+    row-gap: 0px;
+
+}
+
+.site-footer {
+  background: rgb(22, 28, 82);
+  color: white;
+  padding: 3rem 2rem 1rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.site-footer h3 {
+  margin: 0 0 0.75rem;
+  color: #ffc233;
+}
+
+.site-footer p {
+  margin: 0;
+  line-height: 1.6;
+
+
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem !important;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 0.9em;
+}
+
+@media (max-width: 700px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.site-footer li {
+  margin-bottom: 0.4rem;
+}
+
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: #ffc233;
+  text-decoration: underline;
+}
